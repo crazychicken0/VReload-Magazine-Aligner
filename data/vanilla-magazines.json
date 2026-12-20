@@ -1,0 +1,82 @@
+{
+ "guns": [
+  {
+   "name": "10mm Pistol",
+   "mesh": "Meshes/Weapons/10mmPistol/10mmMag01_1.nif",
+   "words": [
+    "10mm",
+    "pistol",
+    "glock",
+    "1911",
+    "beretta"
+   ],
+   "rootInWrist": [ 0.04162, 0.99234, -0.11733, 6.92848, -0.98553, 0.022, -0.1704, -4.90745, -0.16618, 0.12431, 0.97839, 3.73837, 0, 0, 0, 1 ]
+  },
+  {
+   "name": "Submachine Gun",
+   "mesh": "Meshes/Weapons/CombatShotgun/TGunDrumMagSmall_1.nif",
+   "words": [
+    "smg",
+    "submachine",
+    "tgun",
+    "thompson",
+    "mp5",
+    "mp40",
+    "uzi"
+   ],
+   "rootInWrist": [ 0.13435, 0.9791, 0.1533, 17.12241, -0.99066, 0.12806, 0.05812, 2.20315, 0.03798, -0.15719, 0.98701, -0.40341, 0, 0, 0, 1 ]
+  },
+  {
+   "name": "Combat Shotgun",
+   "mesh": "Meshes/Weapons/CombatShotgun/CombatShotgunSmallMag_1.nif",
+   "words": [
+    "shotgun",
+    "saiga",
+    "combatrifle"
+   ],
+   "rootInWrist": [ 0.85137, 0.29816, 0.43168, 9.35664, -0.23609, 0.95319, -0.19071, -6.12435, -0.46672, 0.06064, 0.88247, 4.34663, 0, 0, 0, 1 ]
+  },
+  {
+   "name": "Hunting Rifle",
+   "mesh": "Meshes/Weapons/HuntingRifle/308SmallMag_1.nif",
+   "words": [
+    "hunting",
+    "308",
+    "sniper",
+    "remington"
+   ],
+   "rootInWrist": [ 0.75835, 0.32323, 0.56627, 6.85507, -0.31764, 0.94211, -0.11091, -5.0128, -0.5678, -0.09536, 0.81777, 4.68323, 0, 0, 0, 1 ]
+  },
+  {
+   "name": "Deliverer",
+   "mesh": "Meshes/Weapons/CovertSidearm/CovertSidearmMagazine_1.nif",
+   "words": [
+    "covert",
+    "deliverer",
+    "walther"
+   ],
+   "rootInWrist": [ 0.02028, 0.99831, 0.05659, 6.59272, -0.99036, 0.02879, -0.13809, -4.54774, -0.13918, -0.0516, 0.98902, 3.55805, 0, 0, 0, 1 ]
+  },
+  {
+   "name": "Assault Rifle",
+   "mesh": "Meshes/Weapons/MachineGun/MGMagStraight_1.nif",
+   "words": [
+    "machinegun",
+    "mgmag",
+    "assault",
+    "ar15",
+    "m4a1",
+    "rifle"
+   ],
+   "rootInWrist": [ 0.20616, 0.86534, 0.45686, 8.01483, 0.06989, -0.47821, 0.87595, -2.67898, 0.97646, -0.14705, -0.15845, 7.15986, 0, 0, 0, 1 ]
+  },
+  {
+   "name": "Pipe Gun",
+   "mesh": "Meshes/Weapons/HandMade/Magazines/PipeRifleDrumMag_1.nif",
+   "words": [
+    "pipe",
+    "handmade"
+   ],
+   "rootInWrist": [ 0.20695, 0.86484, 0.45746, 7.96144, 0.06739, -0.47851, 0.87595, -2.59464, 0.97647, -0.14894, -0.15674, 5.05976, 0, 0, 0, 1 ]
+  } ]
+}

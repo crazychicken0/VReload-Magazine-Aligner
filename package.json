@@ -1,0 +1,17 @@
+{
+  "name": "vreload-magazine-aligner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lines up modded guns' magazines with the hand for VReload (Fallout 4 VR)",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "smol-toml": "^1.4.0",
+    "three": "^0.187.0"
+  }
+}

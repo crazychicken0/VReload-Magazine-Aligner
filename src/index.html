@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>VReload Magazine Aligner</title>
+        <style>
+            /*STYLE*/
+        </style>
+    </head>
+    <body>
+        <aside>
+            <h1>VReload Magazine Aligner</h1>
+
+            <section>
+                <h2>1. Gun mod</h2>
+                <p>Open the mod's .ba2 or .nif files, or its folder. You can also drop them on the page.</p>
+                <div class="row">
+                    <label class="button">Open files<input id="open-files" type="file" multiple accept=".nif,.ba2,.toml" /></label>
+                    <label class="button">Open folder<input id="open-folder" type="file" webkitdirectory /></label>
+                </div>
+                <div id="meshes" hidden>
+                    <input id="search" type="search" placeholder="Search meshes" aria-label="Search meshes" />
+                    <select id="mesh-list" size="7" aria-label="Meshes"></select>
+                    <p id="mesh-note" class="note"></p>
+                </div>
+            </section>
+
+            <section id="step-hold" hidden>
+                <h2>2. In the hand</h2>
+                <label class="field">Magazine shape <select id="shape"></select></label>
+                <label class="field">Reloads like <select id="preset"></select></label>
+                <div class="row">
+                    <button id="start">Use this gun's hold</button>
+                    <button id="center">Center in palm</button>
+                </div>
+                <div class="row" role="group" aria-label="Drag handles">
+                    <button data-mode="translate" aria-pressed="true">Move (W)</button>
+                    <button data-mode="rotate" aria-pressed="false">Turn (E)</button>
+                    <button data-mode="end" aria-pressed="false">Open end (R)</button>
+                    <button id="undo">Undo</button>
+                </div>
+                <div id="numbers"></div>
+                <p class="note">Hold Ctrl while dragging to snap. Distances are in game units: one is about 1.4 cm.</p>
+            </section>
+
+            <section id="step-end" hidden>
+                <h2>3. Open end</h2>
+                <p>The yellow ball marks the end that sticks out of the gun. On a gun with its own reload, you bring the magazine to this spot.</p>
+                <p id="end-note" class="note"></p>
+                <button id="find-end">Find it again</button>
+            </section>
+
+            <section id="step-save" hidden>
+                <h2>4. Save</h2>
+                <label class="field">Add-on name <input id="addon-name" value="MyGunMod" spellcheck="false" /></label>
+                <ul id="magazines"></ul>
+                <div class="row">
+                    <button id="save-zip" class="main">Download mod (.zip)</button>
+                    <button id="save-file">Save .toml</button>
+                </div>
+                <p class="note">
+                    Install the .zip with your mod manager. To tune it while the game runs, save the .toml over the installed one, then take a new magazine in the game.
+                </p>
+            </section>
+            <p id="message" role="status"></p>
+        </aside>
+
+        <main>
+            <canvas id="view"></canvas>
+            <div id="view-options">
+                <label><input id="show-hand" type="checkbox" checked /> Hand</label>
+                <label>Fingers <select id="fingers"></select></label>
+                <label><input id="see-through" type="checkbox" /> See-through</label>
+                <label id="ghost-option"><input id="show-ghost" type="checkbox" checked /> Vanilla magazine</label>
+                <button id="face-palm">Palm</button>
+                <button id="face-back">Back</button>
+                <button id="face-thumb">Thumb side</button>
+            </div>
+            <div id="hand-note">
+                <p>
+                    <span id="hand-why">This is a simple stand-in hand. For the real one, and the vanilla magazines to compare with,</span>
+                    open <b>Fallout4 - Meshes.ba2</b> from your game's Data folder. Nothing is uploaded.
+                </p>
+                <label class="button">Open it<input id="open-game" type="file" accept=".ba2" /></label>
+            </div>
+            <div id="empty">Open or drop a gun mod's magazine to start</div>
+            <div id="drop" hidden>Drop the mod's files</div>
+        </main>
+        <script>
+            /*SCRIPT*/
+        </script>
+    </body>
+</html>
